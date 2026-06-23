@@ -1,0 +1,26 @@
+﻿{
+	"name": "Bio Project",
+	"version": "1.0.0.1",
+	"description": "",
+	"id": "",
+	"viewport-width": 854,
+	"viewport-height": 480,
+	"author": "",
+	"email": "",
+	"website": "",
+	"orientations": "any",
+	"c2version": "239",
+	"used-plugins": [
+		"Browser",
+		"Keyboard",
+		"Mouse",
+		"Sprite",
+		"Text",
+		"TiledBg"
+	],
+	"used-behaviors": [
+		"Pin",
+		"bound",
+		"scrollto"
+	]
+}
